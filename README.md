@@ -46,4 +46,3 @@
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"align="center"/> </a></p>
 
 <hr>
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=opiekun&layout=compact&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=opiekun&layout=compact&hide_title=true&langs_count=4&theme=dark_github)
