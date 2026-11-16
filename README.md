@@ -1,14 +1,11 @@
 <h1 align="center">Howdy 🦝</h1>
 <h3 align="center">Magento 2/Adobe Commerce DEV</h3>
-<p align="center"><strong><a href="https://opiekun.github.io/">Explore my Windows 95-style portfolio</a></strong></p>
+<p align="center"><strong><a href="https://opiekun.github.io/">Explore my portfolio</a></strong></p>
 
 - 💬 Ask me about **Magento 2, PHP, javascript**
 
 - 📫 Reach me at: <a href="mailto:opiekun.matheus@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="opiekun"/></a>
-  
-- 🗄️ My resume
-<a href="https://github.com/opiekun/opiekun/blob/main/resume.pdf" target="_blank"><img align="center" src="https://icongr.am/fontawesome/address-card.svg?size=121&color=ffffff" alt="curriculum-matheusmmedeiros" height="30" width="40" /> English </a> 
-<hr>
+  <hr>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/matheusmmedeiros" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="matheusmmedeiros" height="30" width="40" /></a>
