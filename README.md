@@ -1,8 +1,8 @@
 <h1 align="center">Howdy 🦝</h1>
-<h3 align="center">Magento 2/Adobe Commerce DEV</h3>
+<h3 align="center">Software Engineer</h3>
 <p align="center"><strong><a href="https://opiekun.github.io/">Explore my portfolio</a></strong></p>
 
-- 💬 Ask me about **Magento 2, PHP, javascript**
+- 💬 Ask me about **Magento 2, PHP, javascript, C#, Angular**
 
 - 📫 Reach me at: <a href="mailto:opiekun.matheus@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="opiekun"/></a>
   <hr>
